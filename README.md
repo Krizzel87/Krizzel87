@@ -13,10 +13,10 @@
 
 ## OS                 : 
 - Linux CachyOS for Programming  
-- RPI
+- little partners RassberryPI, ESP32, MSI Claw8ai+, Simatic PLCs
 
-- 👀 I’m interested now in embbedSystems, Iot, Robotics,Kinematics,AI/ML. 
-- 🌱 I’m currently learning ROS2, Embbedsystem RTOS, Camerasystems, ML
+- 👀 I’m interested now in embbedSystems, Iot, Robotics,Kinematics,AI/ML,Upscaler, Ai Artist. 
+- 🌱 I’m currently learning Upscaler, Intel Xess SDK
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 
