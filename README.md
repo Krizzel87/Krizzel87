@@ -6,10 +6,13 @@
 - AWL/STL, KOP, VBS, FUB, a little bit Graph. Step7 / WinCC / TIA /  
 ## private Programmer : 
 - most CPP for MCUs
-- a bit Python to make life easier inr ROS2 
+- a bit Python to make life easier inr ROS2  
 - oldschool HTML/php and minimal js for Iot
+- Ai Artist in Comfyui
+- Lokal LLM friend (ollama, n8n, and more)
+
 ## OS                 : 
-- Linux Ubuntu for Programming  
+- Linux CachyOS for Programming  
 - RPI
 
 - 👀 I’m interested now in embbedSystems, Iot, Robotics,Kinematics,AI/ML. 
